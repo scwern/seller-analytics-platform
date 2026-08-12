@@ -1,0 +1,12 @@
+{
+  "event_id": "22e86166-d455-4499-8f3f-f6e48f65ba15",
+  "event_type": "order.created.v1",
+  "version": 1,
+  "occurred_at": "2026-08-12T12:00:00Z",
+  "seller_id": "32c7105d-508e-4ca8-b402-40e6ad8baf72",
+  "payload": {
+    "order_id": "78da5fbc-30b1-46af-ab70-a3ed2628a63a",
+    "total_cents": 3750,
+    "items": [{"product_id": "94577a73-509c-451e-8776-46d7e9ac1fc5", "quantity": 3, "price_cents": 1250}]
+  }
+}
